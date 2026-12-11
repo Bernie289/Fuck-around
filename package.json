@@ -1,0 +1,9 @@
+{
+  "name": "sella-alpine-guide",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node --use-env-proxy server.mjs",
+    "build:html": "node build-html.mjs"
+  }
+}
